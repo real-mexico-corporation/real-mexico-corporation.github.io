@@ -4,87 +4,741 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#08090b">
-  <meta name="description" content="REAL MÉXICO CORPORATION: proyecto virtual de transporte de pasajeros dentro de Roblox.">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="REAL MÉXICO CORPORATION: proyecto virtual de transporte de pasajeros dentro de Roblox. Conoce nuestra flota, comunidad y reclutamiento.">
   <title>REAL MÉXICO CORPORATION | Experiencia, identidad y transporte</title>
   <style>
-    :root{--bg:#090a0c;--panel:#17191d;--text:#f2f3f5;--muted:#adb4be;--silver:#dbe1e8;--line:rgba(210,218,228,.18)}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,"Segoe UI",Arial,sans-serif;background:linear-gradient(135deg,#08090b,#171a20 48%,#090a0c);color:var(--text);line-height:1.6}a{color:inherit;text-decoration:none}button{font:inherit}
-    .topline{height:3px;background:linear-gradient(90deg,#697382,#e6e9ee,#929ba8,#f5f6f8,#697382)}
-    header{position:sticky;top:0;z-index:20;background:rgba(9,10,12,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-    .nav{max-width:1180px;height:68px;margin:auto;padding:0 22px;display:flex;align-items:center;gap:22px}.brand{display:flex;align-items:center;gap:11px;font-weight:900;letter-spacing:.06em}.brand small{display:block;color:#cbd2dc;font-size:.58rem;letter-spacing:.22em}.crest{width:40px;height:40px;border:1px solid #aeb7c4;display:grid;place-items:center;color:#e6e9ed;font-size:.78rem;clip-path:polygon(0 0,100% 0,100% 75%,50% 100%,0 75%)}
-    nav{margin-left:auto;display:flex;align-items:center;gap:16px}nav a{font-size:.82rem;color:#dce0e5}.nav-game,.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;padding:10px 15px;border-radius:4px;font-weight:800;font-size:.82rem}.nav-game{border:1px solid #dce1e7;background:linear-gradient(110deg,#656e79,#eef0f3);color:#101216}.nav-cta,.btn-red{background:linear-gradient(110deg,#8b949f,#e2e6ea);color:#101216}.btn{min-height:46px}.btn-outline{border:1px solid #aeb7c4}.menu-btn{display:none;margin-left:auto;border:1px solid var(--line);background:none;color:white;padding:8px 10px}
-    .hero{min-height:650px;display:flex;align-items:center;background:linear-gradient(90deg,rgba(5,6,8,.97),rgba(7,8,10,.72) 52%,rgba(7,8,10,.38)),linear-gradient(0deg,var(--bg),transparent 30%),url("https://images.unsplash.com/photo-1570125909232-eb263c188f7e?auto=format&fit=crop&w=2000&q=85") center/cover}
-    .hero-inner{max-width:1180px;width:100%;margin:auto;padding:90px 22px}.eyebrow,.section-kicker{color:#d5dae2;font-size:.75rem;font-weight:900;letter-spacing:.22em;text-transform:uppercase}.hero h1{font-size:clamp(3rem,7vw,5.8rem);line-height:.98;margin:18px 0 22px;letter-spacing:-.05em}.hero h1 span{color:#cfd5dc}.hero p{max-width:620px;color:#dedfe2;font-size:1.08rem}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.hero-note{display:inline-block;margin-top:42px;border-left:3px solid #adb6c2;padding:8px 13px;color:#d0d5db;font-size:.78rem;letter-spacing:.12em}
-    .section{padding:86px 22px}.container{max-width:1180px;margin:auto}.section-head{margin-bottom:35px}.section-kicker{color:#cbd2da}h2{font-size:clamp(2rem,4vw,3.15rem);line-height:1.08;margin:10px 0 18px;letter-spacing:-.03em}.lead{color:var(--muted);max-width:760px}
-    .about-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:24px}.feature-panel,.pillar,.info-card,.news-card,.bus-card,.stat{background:linear-gradient(145deg,#1a1d22,#111318);border:1px solid var(--line);border-radius:7px}.feature-panel{padding:28px}.feature-panel h3{color:#dbe1e8;margin-top:0}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.stat{padding:16px}.stat strong{display:block;color:#edf0f4;font-size:1.75rem}.stat span{color:var(--muted);font-size:.76rem}.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:22px}.pillar{padding:22px}.pillar h3{margin:8px 0}.pillar p,.info-card p,.news-card p{color:var(--muted);font-size:.9rem}.symbol{color:#dce1e7}
-    .dark-section{background:linear-gradient(180deg,#111318,#0b0c10)}.fleet-toolbar{display:flex;gap:8px;flex-wrap:wrap;margin:20px 0 24px}.filter{border:1px solid #454c55;background:#17191d;color:#ddd;padding:9px 14px;border-radius:999px;cursor:pointer}.filter.active,.filter:hover{background:#dbe1e8;border-color:#eaf0f5;color:#101216;font-weight:800}.fleet-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.bus-card{padding:21px;transition:.25s}.bus-card:hover{transform:translateY(-5px);border-color:#aeb7c4}.bus-number{color:#edf0f4;font-size:.72rem;font-weight:900;letter-spacing:.12em}.bus-card h3{margin:7px 0 12px}.bus-meta{display:grid;grid-template-columns:1fr 1fr;gap:8px}.bus-meta div{background:#101116;border:1px solid rgba(255,255,255,.04);padding:9px;color:var(--muted);font-size:.78rem}.bus-meta b{display:block;color:#edf0f4}.brand-strip{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin-top:26px}.brand-tile{padding:17px 8px;text-align:center;border:1px solid var(--line);background:#17191d;font-weight:900;color:#dfe4ea}
-    .team-grid,.news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.info-card,.news-card{padding:23px}.info-card h3{color:#dbe1e8}.news-card{border-top:3px solid #aeb7c4}.news-card small{color:#dfe4ea;font-weight:800;letter-spacing:.12em}.recruit{background:linear-gradient(110deg,rgba(7,8,11,.97),rgba(22,25,31,.92)),url("https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=1600&q=80") center/cover;border:1px solid var(--line);padding:40px;border-radius:9px}.recruit-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:28px;align-items:center}.recruit ul{color:#ddd;padding-left:20px}.contact-box{display:flex;justify-content:space-between;align-items:center;gap:25px;padding:34px;border:1px solid var(--line);border-radius:9px;background:linear-gradient(100deg,#1b1e24,#17191e)}
-    footer{background:#07080a;border-top:1px solid var(--line);padding:34px 22px;color:var(--muted)}.footer-inner{max-width:1180px;margin:auto;display:flex;justify-content:space-between;gap:25px;flex-wrap:wrap}.footer-brand{color:#dce1e7;font-weight:900}.fine{font-size:.76rem;max-width:700px}.backtop{position:fixed;right:20px;bottom:20px;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:#dfe4ea;color:#101216;font-weight:900;opacity:0;pointer-events:none;transition:.2s}.backtop.visible{opacity:1;pointer-events:auto}
-    .reveal{opacity:0;transform:translateY(20px);transition:.7s}.reveal.visible{opacity:1;transform:none}
-    @media(max-width:900px){.fleet-grid{grid-template-columns:repeat(2,1fr)}.brand-strip{grid-template-columns:repeat(3,1fr)}nav{gap:9px}.nav-game{display:none}}
-    @media(max-width:700px){.menu-btn{display:block}nav{display:none;position:absolute;top:68px;left:0;right:0;margin:0;padding:18px 22px;background:#101216;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}nav.open{display:flex}.nav-cta{display:none}.hero{min-height:620px}.hero-inner{padding:70px 20px}.hero h1{font-size:clamp(2.7rem,13vw,4.2rem)}.hero-actions .btn{width:100%}.about-grid,.recruit-grid,.pillars,.team-grid,.news-grid{grid-template-columns:1fr}.stats{gap:7px}.stat{padding:12px 9px}.fleet-grid{grid-template-columns:1fr}.brand-strip{grid-template-columns:repeat(2,1fr)}.contact-box{align-items:flex-start;flex-direction:column}.section{padding:65px 18px}.recruit{padding:25px 19px}}
-  </style>
+    :root {
+      --bg:#0b0b0d; --panel:#151518; --panel2:#1c1c20; --red:#c51e2b;
+      --red2:#ed2939; --gold:#c9a34a; --gold2:#f0d48a; --text:#f5f2ec;
+      --muted:#b7b2aa; --line:rgba(201,163,74,.23); --max:1160px;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:88px}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,Segoe UI,Arial,sans-serif;line-height:1.6}
+    a{color:inherit;text-decoration:none}
+    button{font:inherit}
+    .topline{height:4px;background:linear-gradient(90deg,var(--red),var(--gold),var(--red))}
+    header{position:sticky;top:0;z-index:20;background:rgba(11,11,13,.94);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+    .nav{max-width:var(--max);margin:auto;padding:13px 22px;display:flex;align-items:center;justify-content:flex-start;gap:20px}
+    /* Navegación agrupada en el costado derecho del encabezado */
+    #mainNav{margin-left:auto;justify-content:flex-end;flex-wrap:wrap;gap:clamp(9px,1.4vw,19px)}
+    .nav-cta{flex-shrink:0}
+    @media(max-width:900px){#mainNav{margin-left:0}}
+    .brand{display:flex;align-items:center;gap:11px;font-weight:900;letter-spacing:.07em;font-size:.9rem}
+    .crest{width:39px;height:39px;border:1px solid var(--gold);display:grid;place-items:center;color:var(--gold);font-weight:900;clip-path:polygon(0 0,100% 0,100% 75%,50% 100%,0 75%)}
+    .brand small{display:block;color:var(--gold);font-size:.59rem;letter-spacing:.22em}
+    nav{display:flex;align-items:center;gap:19px}
+    nav a{font-size:.83rem;color:#ddd;transition:.2s}
+    nav a:hover{color:var(--gold)}
+    .nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;padding:11px 17px;border-radius:4px;font-weight:800;font-size:.84rem;letter-spacing:.02em;transition:.2s}
+    .nav-cta,.btn-red{background:var(--red);color:white;border:1px solid var(--red)}
+    .nav-cta:hover,.btn-red:hover{background:var(--red2);transform:translateY(-2px)}
+    .btn-outline{border:1px solid var(--gold);color:var(--gold);background:transparent}
+    .btn-outline:hover{background:var(--gold);color:#17130a}
+    .menu-btn{display:none;background:none;border:1px solid var(--line);color:white;border-radius:4px;padding:8px 11px}
+    .hero{min-height:650px;display:flex;align-items:center;position:relative;overflow:hidden;background:
+      linear-gradient(90deg,rgba(7,7,9,.97) 0%,rgba(7,7,9,.86) 48%,rgba(7,7,9,.42) 100%),
+      linear-gradient(0deg,#0b0b0d 0%,transparent 28%),
+      url('https://images.unsplash.com/photo-1570125909232-eb263c188f7e?auto=format&fit=crop&w=2000&q=85') center/cover}
+    .hero:after{content:"";position:absolute;inset:0;background:linear-gradient(120deg,transparent 58%,rgba(197,30,43,.16));pointer-events:none}
+    .hero-inner{max-width:var(--max);width:100%;margin:auto;padding:90px 22px;position:relative;z-index:1}
+    .eyebrow{color:var(--gold);font-size:.76rem;font-weight:900;letter-spacing:.24em;text-transform:uppercase}
+    h1{font-size:clamp(2.7rem,7vw,5.7rem);line-height:.98;max-width:800px;margin:18px 0 22px;letter-spacing:-.045em}
+    h1 span{color:var(--gold)}
+    .hero p{max-width:620px;color:#dedbd5;font-size:1.12rem}
+    .hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+    .hero-note{margin-top:54px;border-left:3px solid var(--red);padding-left:14px;color:#c9c4bb;font-size:.83rem}
+    .section{padding:86px 22px}
+    .container{max-width:var(--max);margin:auto}
+    .section-kicker{color:var(--gold);font-weight:900;text-transform:uppercase;letter-spacing:.2em;font-size:.72rem}
+    h2{font-size:clamp(2rem,4vw,3.15rem);line-height:1.08;margin:10px 0 18px;letter-spacing:-.03em}
+    .lead{color:var(--muted);max-width:760px;font-size:1.03rem}
+    .section-head{margin-bottom:36px}
+    .about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:stretch}
+    .feature-panel{background:linear-gradient(145deg,#1b1b1f,#101013);border:1px solid var(--line);padding:30px;position:relative;overflow:hidden}
+    .feature-panel:after{content:"RMC";position:absolute;right:-8px;bottom:-50px;font-size:9rem;font-weight:1000;color:rgba(201,163,74,.055)}
+    .feature-panel h3{color:var(--gold);margin-top:0}
+    .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}
+    .stat{padding:18px;background:#111114;border:1px solid var(--line)}
+    .stat strong{display:block;color:var(--gold);font-size:1.8rem}
+    .stat span{color:var(--muted);font-size:.78rem}
+    .pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:25px}
+    .pillar{background:var(--panel);border:1px solid #29282a;padding:22px}
+    .pillar .symbol{font-size:1.45rem;color:var(--gold)}
+    .pillar h3{margin:8px 0}
+    .pillar p{margin:0;color:var(--muted);font-size:.9rem}
+    .dark-section{background:#101013;border-top:1px solid #242226;border-bottom:1px solid #242226}
+    .fleet-toolbar{display:flex;gap:9px;flex-wrap:wrap;margin:22px 0 25px}
+    .filter{border:1px solid #49413a;background:#17171b;color:#ddd;padding:9px 14px;border-radius:3px;cursor:pointer;font-size:.82rem}
+    .filter.active,.filter:hover{background:var(--gold);border-color:var(--gold);color:#17130a;font-weight:800}
+    .fleet-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+    .bus-card{background:var(--panel);border:1px solid #302d2a;padding:21px;position:relative;transition:.2s}
+    .bus-card:hover{transform:translateY(-4px);border-color:var(--gold)}
+    .bus-number{color:var(--red2);font-weight:900;font-size:.72rem;letter-spacing:.15em}
+    .bus-card h3{margin:7px 0 12px;font-size:1.15rem}
+    .bus-meta{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+    .bus-meta div{background:#101013;padding:9px;font-size:.78rem;color:var(--muted)}
+    .bus-meta b{display:block;color:#eee;font-size:.82rem}
+    .brand-strip{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin-top:30px}
+    .brand-tile{padding:17px 10px;text-align:center;background:#17171b;border:1px solid var(--line);font-weight:900;color:#e5d7b6;font-size:.82rem}
+    .team-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+    .info-card{background:var(--panel);padding:25px;border:1px solid #302d2a}
+    .info-card h3{color:var(--gold);margin:0 0 9px}
+    .info-card p,.info-card li{color:var(--muted);font-size:.92rem}
+    .info-card ul{padding-left:19px}
+    .recruit{background:linear-gradient(115deg,rgba(10,10,12,.96),rgba(30,12,15,.92)),url('https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=1600&q=80') center/cover;border:1px solid var(--line);padding:42px}
+    .recruit-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center}
+    .recruit ul{color:#ddd;padding-left:20px}
+    .news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+    .news-card{padding:23px;background:var(--panel);border-top:3px solid var(--red)}
+    .news-card small{color:var(--gold);font-weight:800;letter-spacing:.12em}
+    .news-card p{color:var(--muted);font-size:.9rem}
+    .contact-box{display:flex;justify-content:space-between;align-items:center;gap:25px;padding:34px;background:linear-gradient(100deg,#1b1516,#171719);border:1px solid var(--line)}
+    footer{background:#070708;border-top:1px solid var(--line);padding:35px 22px;color:var(--muted)}
+    .footer-inner{max-width:var(--max);margin:auto;display:flex;justify-content:space-between;gap:25px;flex-wrap:wrap}
+    .footer-brand{color:var(--gold);font-weight:900;letter-spacing:.1em}
+    .fine{font-size:.76rem;max-width:700px}
+    .backtop{position:fixed;right:18px;bottom:18px;background:var(--gold);color:#111;padding:10px 13px;border-radius:3px;font-weight:900;display:grid}
+    @media(max-width:900px){nav{gap:11px}nav a{font-size:.75rem}.fleet-grid{grid-template-columns:repeat(2,1fr)}.brand-strip{grid-template-columns:repeat(3,1fr)}}
+    @media(max-width:700px){
+      .menu-btn{display:block}nav{display:none;position:absolute;top:65px;left:0;right:0;background:#101013;padding:18px 22px;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}
+      nav.open{display:flex}.nav-cta{display:none}.hero{min-height:610px}.hero-inner{padding-top:70px}
+      .about-grid,.recruit-grid{grid-template-columns:1fr}.pillars,.team-grid,.news-grid{grid-template-columns:1fr}
+      .stats{grid-template-columns:repeat(3,1fr)}.fleet-grid{grid-template-columns:1fr}.brand-strip{grid-template-columns:repeat(2,1fr)}
+      .contact-box{align-items:flex-start;flex-direction:column}.section{padding:65px 18px}
+    }
+
+/* ===== Animaciones corporativas REAL MÉXICO ===== */
+:root{scroll-behavior:smooth}
+@media (prefers-reduced-motion:no-preference){
+  .hero-inner{animation:rmcHeroIn .9s cubic-bezier(.2,.75,.25,1) both}
+  .eyebrow{animation:rmcFade .8s .12s both}
+  .btn{position:relative;overflow:hidden;transition:transform .25s ease,box-shadow .25s ease,background .25s ease}
+  .btn:hover{transform:translateY(-3px);box-shadow:0 10px 28px rgba(197,30,43,.22)}
+  .btn::after{content:"";position:absolute;top:-120%;left:-35%;width:24%;height:340%;transform:rotate(25deg);background:rgba(255,255,255,.18);transition:left .65s ease}
+  .btn:hover::after{left:125%}
+  .pillar,.feature-panel,.stat,.bus-card,.team-card,.news-card{transition:transform .3s ease,box-shadow .3s ease,border-color .3s ease}
+  .pillar:hover,.feature-panel:hover,.stat:hover,.bus-card:hover,.team-card:hover,.news-card:hover{transform:translateY(-6px);box-shadow:0 16px 34px rgba(0,0,0,.24)}
+  .reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+  .reveal.is-visible{opacity:1;transform:translateY(0)}
+  .reveal-delay-1{transition-delay:.08s}.reveal-delay-2{transition-delay:.16s}.reveal-delay-3{transition-delay:.24s}
+  .hero{background-position:center calc(50% + var(--hero-shift,0px));transition:background-position .12s linear}
+}
+@keyframes rmcHeroIn{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+@keyframes rmcFade{from{opacity:0}to{opacity:1}}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+
+
+/* ===== Experiencia premium RMC: segunda edición ===== */
+:root{--glow-red:rgba(237,41,57,.22);--glow-gold:rgba(201,163,74,.18)}
+body{overflow-x:hidden}
+.topline{position:fixed;top:0;left:0;right:0;z-index:100;height:3px;transform-origin:left;transform:scaleX(0);box-shadow:0 0 14px rgba(237,41,57,.7)}
+header{transition:background .3s ease,box-shadow .3s ease,border-color .3s ease}
+header.scrolled{background:rgba(7,7,9,.97);box-shadow:0 12px 35px rgba(0,0,0,.28);border-color:rgba(201,163,74,.38)}
+.brand{transition:transform .25s ease}.brand:hover{transform:translateY(-2px)}
+.crest{transition:background .3s,color .3s,box-shadow .3s}.brand:hover .crest{background:var(--gold);color:#111;box-shadow:0 0 22px var(--glow-gold)}
+nav a{position:relative;padding:7px 0}nav a:after{content:"";position:absolute;left:0;right:100%;bottom:0;height:2px;background:var(--gold);transition:right .25s ease}nav a:hover:after,nav a.active:after{right:0}nav a.active{color:var(--gold)}
+.hero{isolation:isolate}.hero:before{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background:radial-gradient(ellipse at 72% 42%,rgba(201,163,74,.15),transparent 42%),linear-gradient(115deg,transparent 45%,rgba(197,30,43,.12));animation:heroGlow 8s ease-in-out infinite alternate}
+.hero-inner{z-index:2}.hero h1{text-shadow:0 8px 35px rgba(0,0,0,.35)}.hero h1 span{background:linear-gradient(100deg,#c9a34a,#f5dfa0,#b88932);background-clip:text;-webkit-background-clip:text;color:transparent}
+.hero-note{display:inline-block;margin-top:44px;padding:9px 15px 9px 13px;background:rgba(10,10,12,.42);border:1px solid rgba(201,163,74,.22);border-left:3px solid var(--red);backdrop-filter:blur(8px);letter-spacing:.1em}
+.section{position:relative}.section:not(.hero):after{content:"";position:absolute;bottom:0;left:50%;width:min(82%,900px);height:1px;transform:translateX(-50%);background:linear-gradient(90deg,transparent,rgba(201,163,74,.2),transparent)}
+.section-kicker{display:inline-flex;align-items:center;gap:10px}.section-kicker:before{content:"";width:22px;height:1px;background:var(--red)}
+h2{ text-wrap:balance}.lead{ text-wrap:pretty}
+.feature-panel,.pillar,.info-card,.news-card,.bus-card,.stat,.brand-tile{position:relative;isolation:isolate;overflow:hidden}
+.feature-panel:before,.pillar:before,.info-card:before,.news-card:before,.bus-card:before,.stat:before,.brand-tile:before{content:"";position:absolute;inset:0;z-index:-1;opacity:0;background:linear-gradient(125deg,rgba(201,163,74,.12),transparent 55%,rgba(255,35,65,.13));transition:opacity .35s ease}
+.feature-panel:hover:before,.pillar:hover:before,.info-card:hover:before,.news-card:hover:before,.bus-card:hover:before,.stat:hover:before,.brand-tile:hover:before{opacity:1}
+.pillar,.info-card,.news-card,.brand-tile{transition:transform .32s cubic-bezier(.2,.75,.25,1),border-color .32s,box-shadow .32s}
+.pillar:hover,.info-card:hover,.news-card:hover,.brand-tile:hover{transform:translateY(-7px);border-color:rgba(201,163,74,.7);box-shadow:0 18px 40px rgba(0,0,0,.25)}
+.bus-card{border-radius:5px;transition:transform .35s cubic-bezier(.2,.75,.25,1),border-color .3s,box-shadow .3s; transform-style:preserve-3d}
+.bus-card:after{content:"RMC";position:absolute;right:14px;top:12px;color:rgba(20,75,220,.18);font-size:1.45rem;font-weight:1000;letter-spacing:.08em;pointer-events:none}
+.bus-card:hover{transform:translateY(-8px) scale(1.012);border-color:var(--gold);box-shadow:0 18px 36px rgba(0,0,0,.32),0 0 0 1px rgba(201,163,74,.12)}
+.bus-number{display:inline-block;padding:4px 8px;background:rgba(197,30,43,.1);border-left:2px solid var(--red)}
+.bus-meta div{transition:background .25s,border-color .25s}.bus-card:hover .bus-meta div{background:#17171b}
+.filter{transition:transform .2s,background .2s,border-color .2s,box-shadow .2s}.filter:active{transform:scale(.96)}.filter.active{box-shadow:0 5px 18px rgba(201,163,74,.15)}
+.recruit{position:relative;overflow:hidden;border-radius:5px}.recruit:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(105deg,transparent 25%,rgba(255,255,255,.045) 48%,transparent 70%);transform:translateX(-100%);animation:recruitSweep 9s ease-in-out infinite}
+.contact-box{position:relative;overflow:hidden;border-radius:5px;transition:border-color .3s,box-shadow .3s}.contact-box:hover{border-color:rgba(201,163,74,.65);box-shadow:0 18px 45px rgba(0,0,0,.2)}
+.btn-red{box-shadow:0 7px 22px rgba(197,30,43,.16)}.btn-outline{transition:all .25s}.btn-outline:hover{box-shadow:0 8px 24px var(--glow-gold)}
+.backtop{z-index:30;width:44px;height:44px;display:grid;place-items:center;border:1px solid rgba(255,255,255,.2);box-shadow:0 8px 24px rgba(0,0,0,.3);opacity:0;visibility:hidden;transform:translateY(12px);transition:opacity .25s,visibility .25s,transform .25s,background .25s}.backtop.visible{opacity:1;visibility:visible;transform:translateY(0)}.backtop:hover{background:var(--gold2);transform:translateY(-4px)}
+.footer-brand{display:inline-block}.footer-brand:after{content:"";display:block;width:42px;height:2px;margin-top:8px;background:linear-gradient(90deg,var(--red),var(--gold))}
+.reveal{will-change:transform,opacity}.reveal.is-visible{will-change:auto}
+@keyframes heroGlow{from{opacity:.45}to{opacity:1}}
+@keyframes recruitSweep{0%,65%{transform:translateX(-110%)}85%,100%{transform:translateX(110%)}}
+@media(max-width:700px){.hero:before{background:radial-gradient(ellipse at 80% 35%,rgba(201,163,74,.12),transparent 48%)}.hero-note{margin-top:34px;font-size:.72rem}.backtop{right:14px;bottom:14px}.contact-box{padding:25px}.bus-card:hover{transform:translateY(-3px)}}
+@media(prefers-reduced-motion:reduce){.hero:before,.recruit:after{animation:none!important}.bus-card,.pillar,.info-card,.news-card,.brand-tile{transition:none!important}}
+
+
+
+/* ===== RMC Signature Edition · acabado ejecutivo ===== */
+:root{--glow-gold:rgba(201,163,74,.22);--glow-red:rgba(197,30,43,.2);--surface-glass:rgba(18,18,21,.78)}
+html{scroll-padding-top:100px;scroll-behavior:smooth}
+body{background-image:radial-gradient(ellipse at 8% 14%,rgba(197,30,43,.055),transparent 30%),radial-gradient(ellipse at 92% 55%,rgba(201,163,74,.045),transparent 28%)}
+.topline{position:fixed;z-index:100;top:0;left:0;width:100%;height:3px;transform:scaleX(0);transform-origin:left center;background:linear-gradient(90deg,var(--red),var(--gold2),var(--red));box-shadow:0 0 16px rgba(201,163,74,.35)}
+header{transition:background .3s,border-color .3s,box-shadow .3s}
+header.scrolled{background:rgba(8,8,10,.97);border-color:rgba(201,163,74,.36);box-shadow:0 12px 35px rgba(0,0,0,.24)}
+.nav{min-height:70px}
+.brand{transition:transform .25s}.brand:hover{transform:translateY(-1px)}
+.crest{box-shadow:inset 0 0 0 3px rgba(201,163,74,.08),0 0 22px rgba(201,163,74,.08)}
+.hero{min-height:min(760px,calc(100svh - 70px));background-position:center,center,center calc(50% + var(--hero-shift,0px));}
+.hero:after{background:linear-gradient(90deg,rgba(5,5,7,.2),transparent 68%),linear-gradient(0deg,#0b0b0d 0%,transparent 22%)}
+.hero-inner{padding-top:clamp(76px,11vh,130px);padding-bottom:clamp(76px,11vh,130px)}
+.hero .eyebrow{display:inline-flex;align-items:center;gap:11px;padding:8px 12px;border:1px solid rgba(201,163,74,.28);background:rgba(9,9,11,.42);backdrop-filter:blur(9px)}
+.hero .eyebrow:before{content:"";width:7px;height:7px;border-radius:50%;background:#70c58a;box-shadow:0 0 12px #70c58a}
+.hero p{line-height:1.8;text-wrap:pretty}
+.hero-actions .btn{min-height:48px}
+.section{overflow:clip}
+.section-head{max-width:850px}
+.feature-panel,.pillar,.info-card,.news-card,.bus-card,.stat,.brand-tile{border-radius:7px}
+.feature-panel{box-shadow:0 18px 50px rgba(0,0,0,.12)}
+.stat{border-radius:5px}
+.stat strong{font-variant-numeric:tabular-nums;letter-spacing:-.04em}
+.pillar,.info-card,.news-card{min-height:100%}
+.pillar .symbol{display:grid;place-items:center;width:42px;height:42px;border:1px solid rgba(201,163,74,.35);border-radius:50%;background:rgba(201,163,74,.06)}
+.fleet-toolbar{position:relative}
+.filter{border-radius:999px;padding:10px 16px}
+.fleet-grid{align-items:stretch}
+.bus-card{border-radius:8px;padding:23px;background:linear-gradient(145deg,#19191d,#111114);box-shadow:0 8px 24px rgba(0,0,0,.12)}
+.bus-card h3{letter-spacing:-.02em}
+.bus-meta div{border:1px solid rgba(255,255,255,.035);border-radius:4px}
+.brand-tile{border-radius:5px;letter-spacing:.06em}
+.recruit{border-radius:9px;box-shadow:0 25px 65px rgba(0,0,0,.2)}
+.recruit .feature-panel{background:rgba(15,15,18,.82);backdrop-filter:blur(12px);border-radius:7px}
+.news-card{border-top-width:2px;border-radius:0 0 7px 7px;background:linear-gradient(155deg,#19191d,#121215)}
+.news-card small{display:inline-block;padding:5px 8px;border:1px solid rgba(201,163,74,.25);border-radius:3px}
+.contact-box{border-radius:9px;background:radial-gradient(ellipse at 85% 20%,rgba(201,163,74,.09),transparent 35%),linear-gradient(100deg,#1b1516,#171719)}
+footer{position:relative}footer:before{content:"";position:absolute;top:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,var(--gold),var(--red),transparent);opacity:.65}
+.backtop{right:22px;bottom:22px;width:48px;height:48px;border-radius:50%;font-size:1.2rem;display:grid;place-items:center;opacity:0;visibility:hidden;pointer-events:none;transform:translateY(12px);transition:opacity .25s,visibility .25s,transform .25s,background .25s;z-index:40}
+.backtop.visible{opacity:1;visibility:visible;pointer-events:auto}
+:focus-visible{outline:2px solid var(--gold2);outline-offset:4px}
+::selection{background:rgba(201,163,74,.35);color:white}
+@media(min-width:1100px){.hero-inner{padding-left:30px}.section{padding-top:100px;padding-bottom:100px}.fleet-grid{gap:18px}}
+@media(max-width:700px){.nav{min-height:64px}.hero{min-height:650px}.hero-inner{padding-left:20px;padding-right:20px}.hero h1{font-size:clamp(2.6rem,13vw,4.1rem)}.hero p{font-size:1rem}.hero-actions{align-items:stretch}.hero-actions .btn{width:100%}.stats{gap:7px}.stat{padding:13px 9px}.stat strong{font-size:1.5rem}.stat span{font-size:.69rem}.recruit{padding:25px 19px}.backtop{right:15px;bottom:15px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
+
+
+/* ===== Fondos animados ambientales · RMC Motion Atmosphere ===== */
+body{
+  background-color:#09090b;
+  background-image:
+    radial-gradient(ellipse at 12% 18%,rgba(197,30,43,.15),transparent 34%),
+    radial-gradient(ellipse at 86% 38%,rgba(201,163,74,.105),transparent 32%),
+    radial-gradient(ellipse at 48% 88%,rgba(197,30,43,.09),transparent 38%),
+    linear-gradient(135deg,#09090b 0%,#101014 48%,#0b0b0e 100%);
+  background-size:160% 160%,170% 170%,180% 180%,100% 100%;
+  animation:rmcAmbientDrift 26s ease-in-out infinite alternate;
+}
+body:before,body:after{content:"";position:fixed;inset:0;pointer-events:none;z-index:0}
+body:before{
+  opacity:.38;
+  background:
+    radial-gradient(circle at 14% 28%,rgba(237,41,57,.22) 0,transparent 17%),
+    radial-gradient(circle at 83% 68%,rgba(15,70,210,.24) 0,transparent 19%),
+    radial-gradient(circle at 54% 8%,rgba(20,75,220,.18) 0,transparent 15%);
+  filter:blur(28px);
+  animation:rmcAurora 19s ease-in-out infinite alternate;
+}
+body:after{
+  opacity:.12;
+  background-image:radial-gradient(rgba(240,212,138,.55) .7px,transparent .9px);
+  background-size:34px 34px;
+  mask-image:linear-gradient(to bottom,transparent,black 18%,black 82%,transparent);
+  animation:rmcParticles 48s linear infinite;
+}
+body>*{position:relative;z-index:1}
+.topline,header,.backtop{z-index:100}
+.dark-section{background:linear-gradient(115deg,rgba(16,16,19,.94),rgba(20,15,17,.88),rgba(16,16,19,.94));background-size:220% 220%;animation:rmcSectionFlow 22s ease-in-out infinite alternate}
+.hero:before{background:
+  radial-gradient(ellipse at 72% 42%,rgba(201,163,74,.22),transparent 43%),
+  radial-gradient(ellipse at 22% 78%,rgba(197,30,43,.2),transparent 40%),
+  linear-gradient(115deg,transparent 45%,rgba(197,30,43,.13));
+  background-size:150% 150%;animation:heroGlow 8s ease-in-out infinite alternate,rmcHeroAurora 18s ease-in-out infinite alternate}
+.recruit{background-position:center;background-size:cover;isolation:isolate}
+.recruit:before{content:"";position:absolute;inset:-20%;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 25% 50%,rgba(197,30,43,.25),transparent 45%),radial-gradient(ellipse at 80% 45%,rgba(201,163,74,.19),transparent 42%);animation:rmcAurora 16s ease-in-out infinite alternate}
+@keyframes rmcAmbientDrift{0%{background-position:0% 0%,100% 20%,30% 100%,center}100%{background-position:100% 70%,0% 100%,80% 0%,center}}
+@keyframes rmcAurora{0%{transform:translate3d(-2%,1%,0) scale(.96);opacity:.24}50%{opacity:.48}100%{transform:translate3d(2%,-1%,0) scale(1.08);opacity:.34}}
+@keyframes rmcParticles{from{transform:translateY(0)}to{transform:translateY(-34px)}}
+@keyframes rmcSectionFlow{0%{background-position:0% 50%}100%{background-position:100% 50%}}
+@keyframes rmcHeroAurora{0%{background-position:0% 50%}100%{background-position:100% 50%}}
+@media(prefers-reduced-motion:reduce){body,body:before,body:after,.dark-section,.hero:before,.recruit:before{animation:none!important}}
+
+
+
+/* ===== EXOTIC SIGNATURE: atmosfera cinematografica ===== */
+:root{
+  --exotic-cyan:#c7cdd6;--exotic-violet:#7d8795;--exotic-rose:#eef1f5;
+  --exotic-ink:#08090f;
+}
+html{background:var(--exotic-ink)}
+body{background:linear-gradient(135deg,#08090b 0%,#17191d 42%,#090a0c 100%)}
+body:before{
+  content:"";position:fixed;inset:-25%;z-index:-2;pointer-events:none;
+  background:
+    radial-gradient(ellipse at 15% 20%,rgba(255,35,65,.22),transparent 34%),
+    radial-gradient(ellipse at 82% 18%,rgba(35,105,255,.24),transparent 32%),
+    radial-gradient(ellipse at 72% 78%,rgba(225,20,50,.18),transparent 35%),
+    radial-gradient(ellipse at 22% 85%,rgba(20,75,220,.18),transparent 30%);
+  filter:blur(22px);animation:exoticDrift 24s ease-in-out infinite alternate;
+}
+body:after{
+  content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.22;
+  background-image:linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px);
+  background-size:58px 58px;mask-image:linear-gradient(to bottom,black,transparent 88%);
+}
+#exotic-canvas{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;opacity:.7}
+header,.topline,.backtop{z-index:30}
+.hero{background-color:#090a11}
+.hero:before{background:
+  radial-gradient(ellipse at 70% 35%,rgba(255,35,65,.24),transparent 34%),
+  radial-gradient(ellipse at 88% 72%,rgba(35,105,255,.26),transparent 35%),
+  linear-gradient(115deg,transparent 38%,rgba(255,35,65,.20));
+  background-size:160% 160%;animation:exoticAurora 16s ease-in-out infinite alternate}
+.hero:after{background:linear-gradient(115deg,transparent 38%,rgba(255,35,65,.12) 58%,rgba(146,114,255,.12) 78%,transparent)}
+.hero h1 span{background:linear-gradient(100deg,#c9a34a 0%,#f5dfa0 28%,#56e0d0 58%,#bca5ff 78%,#c9a34a 100%);background-size:250% auto;animation:exoticMetal 9s linear infinite;background-clip:text;-webkit-background-clip:text;color:transparent}
+.section-kicker{color:#e6c778}
+.section-kicker:before{background:linear-gradient(90deg,var(--exotic-cyan),var(--red))}
+.feature-panel,.pillar,.info-card,.news-card,.bus-card,.stat,.brand-tile,.contact-box,.recruit{
+  border-color:rgba(65,115,255,.22);box-shadow:inset 0 1px rgba(255,255,255,.025),0 12px 38px rgba(0,0,0,.12)
+}
+.feature-panel:hover,.pillar:hover,.info-card:hover,.news-card:hover,.bus-card:hover,.stat:hover,.brand-tile:hover{
+  border-color:rgba(65,135,255,.72);box-shadow:0 18px 42px rgba(0,0,0,.32),0 0 28px rgba(45,100,255,.12)
+}
+.bus-number{color:#ff7186;border-left-color:var(--exotic-cyan);background:linear-gradient(90deg,rgba(205,211,220,.14),rgba(110,120,135,.12))}
+.stat strong,.feature-panel h3,.info-card h3{ text-shadow:0 0 22px rgba(201,163,74,.2)}
+.filter.active,.filter:hover{background:linear-gradient(110deg,#c9a34a,#f1d98d);box-shadow:0 0 22px rgba(201,163,74,.18)}
+.btn-red{background:linear-gradient(110deg,#a91427,#e52b46);border-color:#d52a40}
+.btn-outline{border-color:rgba(65,135,255,.72);color:#8abaff}
+.btn-outline:hover{background:linear-gradient(110deg,#ff304f,#236dff);border-color:transparent;color:#090a10}
+.topline{background:linear-gradient(90deg,#ff304f,#236dff,#ff304f,#236dff,#ff304f);background-size:250% 100%;animation:exoticMetal 8s linear infinite}
+footer{position:relative;overflow:hidden}
+footer:before{content:"";position:absolute;left:0;right:0;top:0;height:1px;background:linear-gradient(90deg,transparent,#ff304f,#236dff,#ff304f,transparent);opacity:.8}
+@keyframes exoticDrift{0%{transform:translate3d(-2%,0,0) rotate(0deg) scale(1)}50%{transform:translate3d(2%,2%,0) rotate(5deg) scale(1.08)}100%{transform:translate3d(-1%,3%,0) rotate(-4deg) scale(1.02)}}
+@keyframes exoticAurora{0%{background-position:0% 30%}100%{background-position:100% 70%}}
+@keyframes exoticMetal{to{background-position:250% center}}
+@media(prefers-reduced-motion:reduce){body:before,.hero:before,.hero h1 span,.topline{animation:none!important}}
+@media(max-width:700px){body:after{background-size:42px 42px;opacity:.13}#exotic-canvas{opacity:.38}}
+
+
+/* ===== FIX MOTION BACKGROUND: capa ambiental visible y movimiento continuo ===== */
+html,body{min-height:100%;background:#08090f!important}
+body{position:relative;isolation:isolate;background:linear-gradient(135deg,#090a0c,#1c2026 45%,#090a0c)!important}
+.exotic-bg{position:fixed!important;inset:-18%!important;z-index:0!important;pointer-events:none!important;display:block!important;opacity:1!important;overflow:hidden!important;
+ background:radial-gradient(ellipse at 18% 28%,rgba(255,35,65,.30),transparent 32%),
+ radial-gradient(ellipse at 78% 22%,rgba(35,105,255,.32),transparent 34%),
+ radial-gradient(ellipse at 72% 78%,rgba(220,15,45,.24),transparent 34%),
+ radial-gradient(ellipse at 24% 82%,rgba(15,70,210,.24),transparent 32%),
+ linear-gradient(125deg,#090a0c 0%,#242830 48%,#090a0c 100%);
+ background-size:160% 160%,170% 170%,180% 180%,160% 160%,100% 100%;
+ animation:exoticBackgroundMove 18s ease-in-out infinite alternate!important;will-change:background-position,filter}
+#exotic-canvas{position:fixed!important;inset:0!important;z-index:1!important;pointer-events:none!important;display:block!important;opacity:.72!important}
+body>*:not(.exotic-bg):not(#exotic-canvas){position:relative;z-index:2}
+@keyframes exoticBackgroundMove{0%{background-position:0% 20%,100% 0%,100% 100%,0% 100%,center;filter:hue-rotate(-8deg)}50%{background-position:65% 80%,15% 50%,35% 10%,85% 20%,center;filter:hue-rotate(8deg)}100%{background-position:100% 70%,0% 100%,0% 0%,100% 0%,center;filter:hue-rotate(-4deg)}}
+@media(prefers-reduced-motion:reduce){.exotic-bg{animation:none!important}}
+
+
+/* ===== Reorganización editorial: edición corporativa premium ===== */
+:root{--silver-line:rgba(205,213,224,.22);--silver-glow:rgba(205,213,224,.12)}
+body{background:#090a0d!important}
+header{border-bottom-color:var(--silver-line)!important}
+.topline{background:linear-gradient(90deg,#626b78,#f0f2f5,#8792a1,#e7eaef)!important}
+.hero{min-height: min(780px, calc(100vh - 70px));background-image:linear-gradient(90deg,rgba(5,6,8,.97) 0%,rgba(5,6,8,.78) 48%,rgba(5,6,8,.30) 100%),linear-gradient(0deg,#090a0d 0%,transparent 30%),url('https://images.unsplash.com/photo-1570125909232-eb263c188f7e?auto=format&fit=crop&w=2000&q=85')!important}
+.hero:before{background:radial-gradient(ellipse at 78% 35%,rgba(220,226,235,.20),transparent 38%),linear-gradient(115deg,transparent 48%,rgba(170,180,195,.12))!important}
+.hero:after{background:linear-gradient(120deg,transparent 55%,rgba(220,226,235,.12))!important}
+.hero-inner{padding-top:110px!important;padding-bottom:105px!important}
+.hero-note{border-left-color:#cbd2dc!important}
+.section{position:relative}
+.section-head{max-width:850px}
+#flota{background:linear-gradient(180deg,#111318,#0b0c10 82%)!important}
+#flota .section-head{display:grid;grid-template-columns:minmax(170px,.32fr) 1fr;column-gap:28px;align-items:end}
+#flota .section-head .section-kicker{grid-column:1/-1}
+#flota .section-head h2{margin-bottom:0}
+#flota .section-head .lead{margin:0 0 6px}
+#nosotros .about-grid{grid-template-columns:1.25fr .75fr}
+#nosotros .feature-panel{border-color:var(--silver-line)!important;box-shadow:0 18px 50px rgba(0,0,0,.16)}
+#nosotros .pillars{margin-top:20px}
+#noticias{background:linear-gradient(180deg,#0b0c10,#12151b)!important}
+#noticias .news-card{border-top:0!important;border-left:3px solid #aeb7c4!important;background:linear-gradient(145deg,#1b1e24,#111318)!important;min-height:205px}
+#equipo .info-card{border-color:var(--silver-line)!important;background:linear-gradient(145deg,#1b1e24,#111318)!important}
+#reclutamiento .recruit{border-color:var(--silver-line)!important;background:linear-gradient(110deg,rgba(7,8,11,.97),rgba(22,25,31,.92)),url('https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=1600&q=80') center/cover!important}
+#contacto .contact-box{border-color:var(--silver-line)!important}
+@media(max-width:700px){#flota .section-head{display:block}#flota .section-head .lead{margin-top:12px}.hero{min-height:620px}}
+
+</style>
+
+<style id="silver-monochrome-skin">
+:root{--red:#aeb5bf;--red2:#e4e8ee;--gold:#c3c9d2;--gold2:#f4f6f8;--text:#f2f3f5;--muted:#aeb4bd;--line:rgba(205,212,222,.24);--glow-gold:rgba(220,226,235,.35)}
+html,body{background:#090a0c!important;color:#f0f2f5}
+body{background:linear-gradient(135deg,#08090b 0%,#171a20 48%,#090a0c 100%)!important}
+.exotic-bg{background:linear-gradient(115deg,rgba(5,6,8,.76),rgba(8,9,12,.58) 48%,rgba(5,6,8,.82)),url('https://backiee.com/static/wallpapers/1920x1080/452302.jpg') center/cover no-repeat!important;background-size:cover!important;opacity:.88!important;animation:exoticWaveDrift 34s ease-in-out infinite alternate!important}
+@keyframes exoticWaveDrift{0%{background-position:center center;filter:brightness(.72) contrast(1.08)}50%{background-position:52% 48%;filter:brightness(.88) contrast(1.12)}100%{background-position:48% 54%;filter:brightness(.76) contrast(1.08)}}
+.hero{background-image:linear-gradient(90deg,rgba(5,6,8,.97) 0%,rgba(7,8,10,.82) 48%,rgba(7,8,10,.52) 100%),linear-gradient(0deg,#090a0c 0%,transparent 32%),url('https://backiee.com/static/wallpapers/1920x1080/452302.jpg')!important;background-position:center!important;background-size:cover!important}
+.hero:after{background:linear-gradient(120deg,transparent 52%,rgba(220,226,235,.13))!important}
+
+.hero h1 span{background:linear-gradient(100deg,#8e97a4 0%,#f5f7fa 30%,#aeb6c2 58%,#ffffff 78%,#8e97a4 100%)!important;background-size:250% auto!important;background-clip:text!important;-webkit-background-clip:text!important;color:transparent!important}
+.section-kicker{color:#d5dae2!important}.section-kicker:before{background:linear-gradient(90deg,#f0f2f5,#7d8795)!important}
+.topline{background:linear-gradient(90deg,#697382,#e6e9ee,#929ba8,#f5f6f8,#697382)!important;background-size:250% 100%!important}
+.btn-red{background:linear-gradient(110deg,#737d8b,#d9dee6)!important;border-color:#cbd1da!important;color:#101216!important}
+.btn-outline{border-color:rgba(205,213,224,.72)!important;color:#e0e4ea!important}
+.btn-outline:hover{background:linear-gradient(110deg,#dfe3e9,#8993a1)!important;border-color:transparent!important;color:#090a0c!important}
+.filter.active,.filter:hover{background:linear-gradient(110deg,#8b95a3,#e1e5eb)!important;border-color:#dfe3e9!important;color:#101216!important;box-shadow:0 0 22px rgba(210,218,228,.18)!important}
+.bus-number{color:#edf0f4!important;border-left-color:#aeb7c4!important;background:linear-gradient(90deg,rgba(205,213,224,.14),rgba(105,115,130,.12))!important}
+.brand-tile{color:#e1e5eb!important}.contact-box{background:radial-gradient(ellipse at 85% 20%,rgba(205,213,224,.1),transparent 35%),linear-gradient(100deg,#1b1e24,#17191e)!important}
+footer:before{background:linear-gradient(90deg,transparent,#aeb7c4,#f0f2f5,#aeb7c4,transparent)!important}
+#exotic-canvas{opacity:.48!important}
+
+.nav-game{flex-shrink:0;display:inline-flex;align-items:center;justify-content:center;padding:11px 15px;border:1px solid rgba(220,226,235,.78);border-radius:4px;background:linear-gradient(110deg,#242830,#aeb7c4 55%,#e8ebef);color:#101216;font-size:.8rem;font-weight:900;letter-spacing:.03em;transition:.2s}
+.nav-game:hover{transform:translateY(-2px);box-shadow:0 0 20px rgba(220,226,235,.25)}
+@media(max-width:700px){.nav-game{display:none}}
+</style>
+
 </head>
 <body>
-  <div class="topline"></div>
-  <header>
-    <div class="nav">
-      <a class="brand" href="#inicio"><span class="crest">RMC</span><span>REAL MÉXICO<small>CORPORATION</small></span></a>
-      <button class="menu-btn" id="menuBtn" aria-label="Abrir menú">☰</button>
-      <nav id="mainNav"><a href="#flota">Nuestra flota</a><a href="#nosotros">Nosotros</a><a href="#noticias">Noticias</a><a href="#equipo">Equipo</a><a href="#reclutamiento">Reclutamiento</a><a href="#contacto">Contacto</a></nav>
-      <a class="nav-game" href="https://www.roblox.com/es/games/85139421569357/Mexico-Bus#!/about" target="_blank" rel="noopener">JUGAR EN ROBLOX ↗</a>
-      <a class="nav-cta" href="https://discord.gg/FRVxKV4b" target="_blank" rel="noopener">DISCORD ↗</a>
+<div class="exotic-bg" aria-hidden="true"></div>
+<div class="topline"></div>
+<header>
+  <div class="nav">
+    <a class="brand" href="#inicio"><span class="crest">RMC</span><span>REAL MÉXICO<small>CORPORATION</small></span></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Abrir menú">☰</button>
+    <nav id="mainNav">
+      <a href="#flota">Nuestra flota</a><a href="#nosotros">Nosotros</a><a href="#noticias">Noticias</a>
+      <a href="#equipo">Equipo</a><a href="#reclutamiento">Reclutamiento</a><a href="#contacto">Contacto</a>
+    </nav>
+    <a class="nav-game" href="https://www.roblox.com/es/games/85139421569357/Mexico-Bus#!/about" target="_blank" rel="noopener">JUGAR EN ROBLOX ↗</a>
+    <a class="nav-cta" href="https://discord.gg/FRVxKV4b" target="_blank" rel="noopener">UNIRME A DISCORD ↗</a>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero" id="inicio">
+    <div class="hero-inner">
+      <div class="eyebrow">Corporación virtual · Roblox</div>
+      <h1>REAL MÉXICO<br><span>CORPORATION</span></h1>
+      <p>Conectando destinos. Construyendo experiencias. Una comunidad dedicada a vivir la experiencia del transporte de pasajeros dentro de Roblox.</p>
+      <div class="hero-actions">
+        <a class="btn btn-red" href="#flota">CONOCE NUESTRA FLOTA</a>
+        <a class="btn btn-outline" href="https://discord.gg/FRVxKV4b" target="_blank" rel="noopener">COMUNIDAD OFICIAL ↗</a>
+        <a class="btn btn-outline" href="https://www.roblox.com/es/games/85139421569357/Mexico-Bus#!/about" target="_blank" rel="noopener">JUGAR MEXICO BUS ↗</a>
+      </div>
+      <div class="hero-note">IDENTIDAD · ORGANIZACIÓN · EXPERIENCIA</div>
     </div>
-  </header>
-  <main>
-    <section class="hero" id="inicio">
-      <div class="hero-inner"><div class="eyebrow">Corporación virtual · Roblox</div><h1>REAL MÉXICO<br><span>CORPORATION</span></h1><p>Conectando destinos. Construyendo experiencias. Una comunidad dedicada a vivir la experiencia del transporte de pasajeros dentro de Roblox.</p><div class="hero-actions"><a class="btn btn-red" href="#flota">CONOCE NUESTRA FLOTA</a><a class="btn btn-outline" href="https://discord.gg/FRVxKV4b" target="_blank" rel="noopener">COMUNIDAD OFICIAL ↗</a><a class="btn btn-outline" href="https://www.roblox.com/es/games/85139421569357/Mexico-Bus#!/about" target="_blank" rel="noopener">JUGAR MEXICO BUS ↗</a></div><div class="hero-note">IDENTIDAD · ORGANIZACIÓN · EXPERIENCIA</div></div>
-    </section>
-    <section class="section dark-section" id="flota">
-      <div class="container">
-        <div class="section-head reveal"><div class="section-kicker">Catálogo oficial</div><h2>Nuestra flota</h2><p class="lead">17 unidades virtuales de seis fabricantes. Filtra el catálogo por marca para encontrar cada modelo.</p></div>
-        <div class="fleet-toolbar reveal" id="filters">
-          <button class="filter active" data-filter="Todos">Todas las unidades</button><button class="filter" data-filter="Volvo">Volvo</button><button class="filter" data-filter="Irizar">Irizar</button><button class="filter" data-filter="Ayco">Ayco</button><button class="filter" data-filter="Marcopolo">Marcopolo</button><button class="filter" data-filter="Ayats">Ayats</button><button class="filter" data-filter="Mercedes-Benz">Mercedes-Benz</button>
+  </section>
+
+  <section class="section dark-section" id="flota">
+    <div class="container">
+      <div class="section-head"><div class="section-kicker">Catálogo oficial</div><h2>Nuestra flota</h2><p class="lead">17 unidades virtuales de seis fabricantes. Filtra el catálogo por marca para encontrar cada modelo.</p></div>
+      <div class="fleet-toolbar" id="filters">
+        <button class="filter active" data-filter="Todos">Todas las unidades</button>
+        <button class="filter" data-filter="Volvo">Volvo</button><button class="filter" data-filter="Irizar">Irizar</button>
+        <button class="filter" data-filter="Ayco">Ayco</button><button class="filter" data-filter="Marcopolo">Marcopolo</button>
+        <button class="filter" data-filter="Ayats">Ayats</button><button class="filter" data-filter="Mercedes-Benz">Mercedes-Benz</button>
+      </div>
+      <div class="fleet-grid" id="fleetGrid"></div>
+      <div class="brand-strip">
+        <div class="brand-tile">VOLVO</div><div class="brand-tile">IRIZAR</div><div class="brand-tile">AYCO</div>
+        <div class="brand-tile">MARCOPOLO</div><div class="brand-tile">AYATS</div><div class="brand-tile">MERCEDES-BENZ</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="nosotros">
+    <div class="container">
+      <div class="section-head"><div class="section-kicker">Quiénes somos</div><h2>Una experiencia de transporte<br>con identidad propia.</h2>
+        <p class="lead">REAL MÉXICO CORPORATION es un proyecto virtual independiente desarrollado dentro de Roblox. Nuestro propósito es reunir a conductores, colaboradores y pasajeros en una experiencia organizada, entretenida y enfocada en el transporte de pasajeros.</p>
+      </div>
+      <div class="about-grid">
+        <div class="feature-panel">
+          <h3>Nuestra historia</h3>
+          <p>REAL MÉXICO CORPORATION nace como un proyecto virtual enfocado en representar el transporte de pasajeros, reuniendo diferentes modelos de autobuses y creando una comunidad alrededor de esta actividad.</p>
+          <p>Buscamos fortalecer nuestra organización, ampliar nuestras experiencias virtuales y ofrecer nuevas actividades a quienes forman parte de nuestra comunidad.</p>
         </div>
-        <div class="fleet-grid reveal" id="fleetGrid"></div>
-        <div class="brand-strip reveal"><div class="brand-tile">VOLVO</div><div class="brand-tile">IRIZAR</div><div class="brand-tile">AYCO</div><div class="brand-tile">MARCOPOLO</div><div class="brand-tile">AYATS</div><div class="brand-tile">MERCEDES-BENZ</div></div>
+        <div class="feature-panel">
+          <h3>La corporación en cifras</h3>
+          <div class="stats">
+            <div class="stat"><strong>17</strong><span>Unidades en catálogo</span></div>
+            <div class="stat"><strong>6</strong><span>Fabricantes</span></div>
+            <div class="stat"><strong>1</strong><span>Comunidad</span></div>
+          </div>
+          <p style="color:var(--muted);font-size:.86rem;margin-top:20px">Una flota diversa para representar diferentes modalidades de servicio.</p>
+        </div>
       </div>
-    </section>
-    <section class="section" id="nosotros">
-      <div class="container">
-        <div class="section-head reveal"><div class="section-kicker">Quiénes somos</div><h2>Una experiencia de transporte<br>con identidad propia.</h2><p class="lead">REAL MÉXICO CORPORATION es un proyecto virtual independiente desarrollado dentro de Roblox. Nuestro propósito es reunir a conductores, colaboradores y pasajeros en una experiencia organizada, entretenida y enfocada en el transporte de pasajeros.</p></div>
-        <div class="about-grid reveal"><div class="feature-panel"><h3>Nuestra historia</h3><p>REAL MÉXICO CORPORATION nace como un proyecto virtual enfocado en representar el transporte de pasajeros, reuniendo diferentes modelos de autobuses y creando una comunidad alrededor de esta actividad.</p><p>Buscamos fortalecer nuestra organización, ampliar nuestras experiencias virtuales y ofrecer nuevas actividades a quienes forman parte de nuestra comunidad.</p></div><div class="feature-panel"><h3>La corporación en cifras</h3><div class="stats"><div class="stat"><strong>17</strong><span>Unidades en catálogo</span></div><div class="stat"><strong>6</strong><span>Fabricantes</span></div><div class="stat"><strong>1</strong><span>Comunidad</span></div></div></div></div>
-        <div class="pillars reveal"><article class="pillar"><div class="symbol">◎</div><h3>Misión</h3><p>Desarrollar una experiencia virtual de transporte organizada y de calidad, fomentando la responsabilidad, el trabajo en equipo y la participación.</p></article><article class="pillar"><div class="symbol">◇</div><h3>Visión</h3><p>Ser una corporación virtual reconocida por su organización, identidad, flota y compromiso con la comunidad.</p></article><article class="pillar"><div class="symbol">✦</div><h3>Valores</h3><p>Responsabilidad, respeto, compromiso, organización, trabajo en equipo, profesionalismo y honestidad.</p></article></div>
+      <div class="pillars">
+        <article class="pillar"><div class="symbol">◎</div><h3>Misión</h3><p>Desarrollar una experiencia virtual de transporte organizada y de calidad, fomentando la responsabilidad, el trabajo en equipo y la participación.</p></article>
+        <article class="pillar"><div class="symbol">◇</div><h3>Visión</h3><p>Ser una corporación virtual reconocida por su organización, identidad, flota y compromiso con la comunidad.</p></article>
+        <article class="pillar"><div class="symbol">✦</div><h3>Valores</h3><p>Responsabilidad, respeto, compromiso, organización, trabajo en equipo, profesionalismo y honestidad.</p></article>
       </div>
-    </section>
-    <section class="section dark-section" id="noticias">
-      <div class="container"><div class="section-head reveal"><div class="section-kicker">Actualidad RMC</div><h2>Noticias y comunicados</h2><p class="lead">Novedades oficiales de la corporación.</p></div><div class="news-grid reveal"><article class="news-card"><small>FLOTA</small><h3>Actualizaciones de unidades</h3><p>Consulta las incorporaciones, cambios y novedades de nuestro catálogo de autobuses.</p></article><article class="news-card"><small>COMUNIDAD</small><h3>Actividades y eventos</h3><p>Anuncios de recorridos, eventos y actividades para los integrantes.</p></article><article class="news-card"><small>COMUNICADOS</small><h3>Información oficial</h3><p>Convocatorias, avisos importantes y novedades del proyecto.</p></article></div></div>
-    </section>
-    <section class="section" id="equipo">
-      <div class="container"><div class="section-head reveal"><div class="section-kicker">Nuestra gente</div><h2>Personal y conductores</h2><p class="lead">Nuestro equipo es parte fundamental de la experiencia RMC.</p></div><div class="team-grid reveal"><article class="info-card"><h3>Conductores</h3><p>Participan en los servicios y recorridos virtuales con responsabilidad y respeto.</p></article><article class="info-card"><h3>Colaboradores</h3><p>Apoyan en las actividades, organización y desarrollo de la comunidad.</p></article><article class="info-card"><h3>Comunidad</h3><p>Pasajeros y miembros comparten nuevas experiencias dentro del proyecto.</p></article></div></div>
-    </section>
-    <section class="section dark-section" id="reclutamiento">
-      <div class="container"><div class="recruit reveal"><div class="recruit-grid"><div><div class="section-kicker">Forma parte del proyecto</div><h2>Tu próximo destino<br>puede ser con RMC.</h2><p class="lead">¿Te interesa el transporte virtual y quieres participar en nuestra comunidad?</p><ul><li>Responsabilidad y respeto.</li><li>Interés en el transporte virtual.</li><li>Disponibilidad para participar.</li><li>Disposición para trabajar en equipo.</li></ul><a class="btn btn-red" href="https://discord.gg/FRVxKV4b" target="_blank" rel="noopener">CONSULTAR RECLUTAMIENTO ↗</a></div><div class="feature-panel"><h3>¿Cómo unirte?</h3><p>Entra al servidor oficial de Discord y consulta los canales de información y reclutamiento.</p><p style="color:#dbe1e8;font-weight:800">Tu participación impulsa nuestra comunidad.</p></div></div></div></div>
-    </section>
-    <section class="section" id="contacto">
-      <div class="container"><div class="contact-box reveal"><div><div class="section-kicker">Conecta con nosotros</div><h2 style="margin-bottom:8px">Únete a la comunidad.</h2><p class="lead" style="margin:0">Conoce nuestras actividades y mantente al tanto de las novedades.</p></div><a class="btn btn-red" href="https://discord.gg/FRVxKV4b" target="_blank" rel="noopener">DISCORD OFICIAL ↗</a></div></div>
-    </section>
-  </main>
-  <footer><div class="footer-inner"><div><div class="footer-brand">REAL MÉXICO CORPORATION</div><div>Conectando destinos. Construyendo experiencias.</div></div><div class="fine">Proyecto virtual independiente desarrollado dentro de Roblox. REAL MÉXICO CORPORATION no está afiliada oficialmente con las compañías mencionadas.</div><div class="fine">© <span id="year"></span> REAL MÉXICO CORPORATION.</div></div></footer>
-  <a class="backtop" id="backtop" href="#inicio" aria-label="Volver arriba">↑</a>
-  <script>
-    const buses=[
-      ["Volvo","Volvo 9800","2018","6x2","Turismo / Larga Distancia"],["Volvo","Volvo 9800 YM 2021","2021","4x2 y 6x2","Turismo / Larga Distancia"],["Volvo","Volvo 9800 NG","2026","4x2 y 6x2","Turismo / Larga Distancia"],["Irizar","Irizar i8","2024","6x2 / 4x2","Turismo / Lujo"],["Irizar","Irizar PB","2012","6x2 / 4x2","Turismo / Lujo"],["Irizar","Irizar i5 efficient","2024-2026","4x2","Turismo / Media Distancia"],["Irizar","Irizar i6s Efficient","2025-2026","4x2","Turismo / Eficiente"],["Irizar","Irizar i6","2012","4x2","Turismo"],["Ayco","Ayco Nervi 3.4","Actual","4x2","Turismo / Media Distancia"],["Ayco","Ayco Zafiro Sport G2","2002","4x2","Turismo"],["Ayco","Ayco Zafiro GT","2021","4x2","Turismo / Gran Turismo"],["Marcopolo","Marcopolo G7","2017","4x2","Turismo"],["Marcopolo","Marcopolo G8 DD","2024-2025","6x2","Double Decker / Lujo"],["Marcopolo","Marcopolo G7 Viaggio","2017","4x2","Turismo / Media Distancia"],["Marcopolo","Marcopolo G7 DD","2017","6x2","Double Decker"],["Ayats","Ayats Eclipse","2011","4x2","Turismo / Lujo"],["Mercedes-Benz","Mercedes-Benz Sprinter","2012","Van","Traslado Privado / Grupos Pequeños"]];
-    const grid=document.getElementById("fleetGrid");
-    function renderFleet(filter="Todos"){grid.innerHTML="";buses.forEach((b,i)=>{if(filter!="Todos"&&b[0]!=filter)return;const card=document.createElement("article");card.className="bus-card";card.innerHTML='<div class="bus-number">UNIDAD '+String(i+1).padStart(2,"0")+" · "+b[0].toUpperCase()+'</div><h3>'+b[1]+'</h3><div class="bus-meta"><div><b>Año</b>'+b[2]+'</div><div><b>Configuración</b>'+b[3]+'</div><div style="grid-column:1/-1"><b>Servicio</b>'+b[4]+"</div></div>";grid.appendChild(card)})}
-    renderFleet();
-    document.getElementById("filters").addEventListener("click",e=>{const btn=e.target.closest("[data-filter]");if(!btn)return;document.querySelectorAll(".filter").forEach(x=>x.classList.remove("active"));btn.classList.add("active");renderFleet(btn.dataset.filter)});
-    document.getElementById("year").textContent=new Date().getFullYear();
-    const menu=document.getElementById("menuBtn"),nav=document.getElementById("mainNav");
-    menu.addEventListener("click",()=>{nav.classList.toggle("open");menu.textContent=nav.classList.contains("open")?"✕":"☰"});
-    nav.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>nav.classList.remove("open")));
-    const back=document.getElementById("backtop");addEventListener("scroll",()=>back.classList.toggle("visible",scrollY>500),{passive:true});
-    const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add("visible");observer.unobserve(e.target)}}),{threshold:.12});document.querySelectorAll(".reveal").forEach(el=>observer.observe(el));
-  </script>
+    </div>
+  </section>
+
+  <section class="section" id="noticias">
+    <div class="container">
+      <div class="section-head"><div class="section-kicker">Actualidad RMC</div><h2>Noticias y comunicados</h2><p class="lead">Este espacio está preparado para publicar novedades oficiales de la corporación.</p></div>
+      <div class="news-grid">
+        <article class="news-card"><small>FLOTA</small><h3>Actualizaciones de unidades</h3><p>Consulta aquí las incorporaciones, cambios y novedades de nuestro catálogo de autobuses.</p></article>
+        <article class="news-card"><small>COMUNIDAD</small><h3>Actividades y eventos</h3><p>Próximamente: anuncios de recorridos, eventos y actividades para los integrantes.</p></article>
+        <article class="news-card"><small>COMUNICADOS</small><h3>Información oficial</h3><p>Publicaremos aquí convocatorias, avisos importantes y novedades del proyecto.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="equipo">
+    <div class="container">
+      <div class="section-head"><div class="section-kicker">Nuestra gente</div><h2>Personal y conductores</h2><p class="lead">Nuestro equipo es parte fundamental de la experiencia RMC. Conductores y colaboradores contribuyen a mantener una comunidad activa, respetuosa y organizada.</p></div>
+      <div class="team-grid">
+        <article class="info-card"><h3>Conductores</h3><p>Participan en los servicios y recorridos virtuales, representando a la corporación con responsabilidad y respeto.</p></article>
+        <article class="info-card"><h3>Colaboradores</h3><p>Apoyan en las actividades, organización y desarrollo de la comunidad.</p></article>
+        <article class="info-card"><h3>Comunidad</h3><p>Pasajeros y miembros hacen posible compartir nuevas experiencias y actividades dentro del proyecto.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section dark-section" id="reclutamiento">
+    <div class="container">
+      <div class="recruit">
+        <div class="recruit-grid">
+          <div><div class="section-kicker">Forma parte del proyecto</div><h2>Tu próximo destino<br>puede ser con RMC.</h2>
+            <p class="lead">¿Te interesa el transporte virtual y quieres participar en nuestra comunidad?</p>
+            <ul><li>Responsabilidad y respeto.</li><li>Interés en el transporte virtual.</li><li>Disponibilidad para participar.</li><li>Disposición para trabajar en equipo.</li></ul>
+            <a class="btn btn-red" href="https://discord.gg/FRVxKV4b" target="_blank" rel="noopener">CONSULTAR RECLUTAMIENTO ↗</a>
+          </div>
+          <div class="feature-panel"><h3>¿Cómo unirte?</h3><p>Entra al servidor oficial de Discord y consulta los canales de información y reclutamiento. Allí podrás conocer los pasos y requisitos vigentes.</p><p style="color:var(--gold);font-weight:800">Tu participación impulsa nuestra comunidad.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section dark-section" id="contacto">
+    <div class="container">
+      <div class="contact-box">
+        <div><div class="section-kicker">Conecta con nosotros</div><h2 style="margin-bottom:8px">Únete a la comunidad.</h2><p class="lead" style="margin:0">Conoce nuestras actividades, participa y mantente al tanto de las novedades de REAL MÉXICO CORPORATION.</p></div>
+        <a class="btn btn-red" href="https://discord.gg/FRVxKV4b" target="_blank" rel="noopener">DISCORD OFICIAL ↗</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <div><div class="footer-brand">REAL MÉXICO CORPORATION</div><div style="font-size:.84rem">Conectando destinos. Construyendo experiencias.</div></div>
+    <div class="fine">Proyecto virtual independiente desarrollado dentro de Roblox. REAL MÉXICO CORPORATION no representa ni está afiliada oficialmente con Volvo, Irizar, Ayco, Marcopolo, Ayats, Mercedes-Benz, Roblox ni sus respectivas compañías. Los nombres de fabricantes se utilizan únicamente para identificar los modelos representados en el catálogo virtual.</div>
+    <div class="fine">© <span id="year"></span> REAL MÉXICO CORPORATION. Todos los derechos reservados al proyecto.</div>
+  </div>
+</footer>
+<a class="backtop" id="backtop" href="#inicio" aria-label="Volver arriba">↑</a>
+<script>
+const buses = [
+  ["Volvo","Volvo 9800","2018","6x2","Turismo / Larga Distancia"],
+  ["Volvo","Volvo 9800 YM 2021","2021","4x2 y 6x2","Turismo / Larga Distancia"],
+  ["Volvo","Volvo 9800 NG","2026","4x2 y 6x2","Turismo / Larga Distancia"],
+  ["Irizar","Irizar i8","2024","6x2 / 4x2","Turismo / Lujo"],
+  ["Irizar","Irizar PB","2012","6x2 / 4x2","Turismo / Lujo"],
+  ["Irizar","Irizar i5 efficient","2024-2026","4x2","Turismo / Media Distancia"],
+  ["Irizar","Irizar i6s Efficient","2025-2026","4x2","Turismo / Eficiente"],
+  ["Irizar","Irizar i6","2012","4x2","Turismo"],
+  ["Ayco","Ayco Nervi 3.4","Actual","4x2","Turismo / Media Distancia"],
+  ["Ayco","Ayco Zafiro Sport G2","2002","4x2","Turismo"],
+  ["Ayco","Ayco Zafiro GT","2021","4x2","Turismo / Gran Turismo"],
+  ["Marcopolo","Marcopolo G7","2017","4x2","Turismo"],
+  ["Marcopolo","Marcopolo G8 DD","2024-2025","6x2","Double Decker / Lujo"],
+  ["Marcopolo","Marcopolo G7 Viaggio","2017","4x2","Turismo / Media Distancia"],
+  ["Marcopolo","Marcopolo G7 DD","2017","6x2","Double Decker"],
+  ["Ayats","Ayats Eclipse","2011","4x2","Turismo / Lujo"],
+  ["Mercedes-Benz","Mercedes-Benz Sprinter","2012","Van","Traslado Privado / Grupos Pequeños"]
+];
+const grid = document.getElementById('fleetGrid');
+function renderFleet(filter="Todos"){
+  grid.innerHTML = "";
+  buses.filter(b=>filter==="Todos"||b[0]===filter).forEach((b,i)=>{
+    const originalIndex=buses.indexOf(b)+1;
+    const card=document.createElement('article'); card.className='bus-card';
+    card.innerHTML=`<div class="bus-number">UNIDAD ${String(originalIndex).padStart(2,'0')} · ${b[0].toUpperCase()}</div>
+      <h3>${b[1]}</h3><div class="bus-meta">
+      <div><b>Año</b>${b[2]}</div><div><b>Configuración</b>${b[3]}</div>
+      <div style="grid-column:1/-1"><b>Servicio</b>${b[4]}</div></div>`;
+    grid.appendChild(card);
+  });
+}
+renderFleet();
+document.getElementById('filters').addEventListener('click',e=>{
+  const btn=e.target.closest('button[data-filter]'); if(!btn)return;
+  document.querySelectorAll('.filter').forEach(x=>x.classList.remove('active'));
+  btn.classList.add('active');renderFleet(btn.dataset.filter);
+});
+// El menú móvil se controla desde el módulo de navegación premium inferior.
+document.getElementById('year').textContent=new Date().getFullYear();
+const back=document.getElementById('backtop');
+
+// Animaciones accesibles: aparición al desplazarse y contadores.
+(function(){
+  const reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const revealTargets=document.querySelectorAll(
+    '.section-head,.about-grid,.stats,.pillars,.fleet-toolbar,.fleet-grid,.team-grid,.news-grid,.contact-grid,.feature-panel,.pillar'
+  );
+  revealTargets.forEach((el,i)=>{
+    el.classList.add('reveal');
+    if(i%4===1)el.classList.add('reveal-delay-1');
+    if(i%4===2)el.classList.add('reveal-delay-2');
+    if(i%4===3)el.classList.add('reveal-delay-3');
+  });
+  if(reduce || !('IntersectionObserver' in window)){
+    revealTargets.forEach(el=>el.classList.add('is-visible'));
+  }else{
+    const observer=new IntersectionObserver(entries=>{
+      entries.forEach(entry=>{
+        if(entry.isIntersecting){
+          entry.target.classList.add('is-visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    },{threshold:.12,rootMargin:'0px 0px -35px 0px'});
+    revealTargets.forEach(el=>observer.observe(el));
+  }
+
+  // Los números conservan su valor original y cuentan suavemente al entrar.
+  const stats=document.querySelectorAll('.stat strong');
+  stats.forEach(el=>{
+    const target=parseInt(el.textContent.replace(/[^\d]/g,''),10);
+    if(!Number.isFinite(target))return;
+    el.dataset.target=String(target);
+    if(!reduce)el.textContent='0';
+  });
+  if(!reduce && 'IntersectionObserver' in window){
+    const countObserver=new IntersectionObserver(entries=>{
+      entries.forEach(entry=>{
+        if(!entry.isIntersecting)return;
+        const el=entry.target, target=Number(el.dataset.target), duration=1000;
+        const start=performance.now();
+        function tick(now){
+          const progress=Math.min((now-start)/duration,1);
+          const eased=1-Math.pow(1-progress,3);
+          el.textContent=String(Math.round(target*eased));
+          if(progress<1)requestAnimationFrame(tick);
+        }
+        requestAnimationFrame(tick);
+        countObserver.unobserve(el);
+      });
+    },{threshold:.6});
+    stats.forEach(el=>countObserver.observe(el));
+  }
+
+  // Desplazamiento de fondo muy sutil en escritorio; no afecta al contenido.
+  const hero=document.querySelector('.hero');
+  if(hero && !reduce && window.matchMedia('(min-width: 800px)').matches){
+    let ticking=false;
+    window.addEventListener('scroll',()=>{
+      if(ticking)return;
+      ticking=true;
+      requestAnimationFrame(()=>{
+        const shift=Math.min(window.scrollY*.12,70);
+        hero.style.setProperty('--hero-shift',shift+'px');
+        ticking=false;
+      });
+    },{passive:true});
+  }
+})();
+
+
+// ===== Interacciones premium y navegación inteligente =====
+(function(){
+  const bar=document.querySelector('.topline');
+  const header=document.querySelector('header');
+  const back=document.getElementById('backtop');
+  const navLinks=[...document.querySelectorAll('#mainNav a')];
+  const sections=navLinks.map(a=>document.querySelector(a.getAttribute('href'))).filter(Boolean);
+  let scheduled=false;
+  function updateScroll(){
+    const max=document.documentElement.scrollHeight-window.innerHeight;
+    const progress=max>0?window.scrollY/max:0;
+    bar.style.transform=`scaleX(${progress})`;
+    header.classList.toggle('scrolled',window.scrollY>24);
+    back.classList.toggle('visible',window.scrollY>500);
+    scheduled=false;
+  }
+  window.addEventListener('scroll',()=>{if(!scheduled){requestAnimationFrame(updateScroll);scheduled=true;}},{passive:true});
+  updateScroll();
+
+  if('IntersectionObserver' in window){
+    const spy=new IntersectionObserver(entries=>{
+      entries.forEach(entry=>{
+        if(entry.isIntersecting){
+          navLinks.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+entry.target.id));
+        }
+      });
+    },{rootMargin:'-28% 0px -62% 0px',threshold:0});
+    sections.forEach(section=>spy.observe(section));
+  }
+
+  const menu=document.getElementById('menuBtn');
+  const mainNav=document.getElementById('mainNav');
+  menu.setAttribute('aria-expanded','false');
+  menu.addEventListener('click',()=>{
+    const open=mainNav.classList.toggle('open');
+    menu.setAttribute('aria-expanded',String(open));
+    menu.setAttribute('aria-label',open?'Cerrar menú':'Abrir menú');
+    menu.textContent=open?'✕':'☰';
+  });
+  function closeMenu(){mainNav.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.setAttribute('aria-label','Abrir menú');menu.textContent='☰';}
+  navLinks.forEach(a=>a.addEventListener('click',closeMenu));
+  document.addEventListener('click',e=>{if(!mainNav.contains(e.target)&&!menu.contains(e.target))closeMenu();});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMenu();});
+
+  // Entrada escalonada para cada unidad, también al cambiar filtros.
+  const fleet=document.getElementById('fleetGrid');
+  const fleetObserver=new MutationObserver(()=>{
+    [...fleet.children].forEach((card,index)=>{
+      card.style.opacity='0';card.style.transform='translateY(14px)';
+      card.style.transition=`opacity .45s ease ${Math.min(index,8)*55}ms, transform .45s cubic-bezier(.2,.75,.25,1) ${Math.min(index,8)*55}ms, border-color .3s, box-shadow .3s`;
+      requestAnimationFrame(()=>{card.style.opacity='1';card.style.transform='translateY(0)';});
+    });
+  });
+  fleetObserver.observe(fleet,{childList:true});
+
+  // Pequeño efecto de inclinación solo con ratón/trackpad, sin afectar móviles.
+  if(window.matchMedia('(hover:hover) and (pointer:fine)').matches && !window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+    fleet.addEventListener('pointermove',e=>{
+      const card=e.target.closest('.bus-card');if(!card)return;
+      const r=card.getBoundingClientRect();
+      const x=(e.clientX-r.left)/r.width-.5;const y=(e.clientY-r.top)/r.height-.5;
+      card.style.transform=`perspective(850px) rotateX(${-y*3}deg) rotateY(${x*3}deg) translateY(-5px)`;
+    });
+    fleet.addEventListener('pointerout',e=>{const card=e.target.closest('.bus-card');if(card && !card.contains(e.relatedTarget))card.style.transform='';});
+  }
+})();
+
+</script>
+
+<script>
+// Particulas ambientales ligeras: sin librerias, adaptables y accesibles.
+(()=>{
+  const reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(reduce)return;
+  const canvas=document.createElement('canvas');canvas.id='exotic-canvas';canvas.setAttribute('aria-hidden','true');
+  document.body.prepend(canvas);
+  const ctx=canvas.getContext('2d',{alpha:true});if(!ctx)return;
+  let w=0,h=0,dpr=1,particles=[],raf=0;
+  const colors=['205,211,220','150,158,170','235,238,242','105,114,128'];
+  function resize(){
+    dpr=Math.min(window.devicePixelRatio||1,1.6);w=innerWidth;h=innerHeight;
+    canvas.width=Math.round(w*dpr);canvas.height=Math.round(h*dpr);
+    canvas.style.width=w+'px';canvas.style.height=h+'px';ctx.setTransform(dpr,0,0,dpr,0,0);
+    const count=Math.min(58,Math.max(22,Math.floor(w*h/26000)));
+    particles=Array.from({length:count},()=>({x:Math.random()*w,y:Math.random()*h,r:.6+Math.random()*1.8,vx:(Math.random()-.5)*.22,vy:-.12-Math.random()*.24,a:.18+Math.random()*.42,c:colors[Math.floor(Math.random()*colors.length)],phase:Math.random()*6.28}));
+  }
+  function draw(){
+    ctx.clearRect(0,0,w,h);
+    for(const p of particles){
+      p.x+=p.vx+Math.sin(p.phase+=.004)*.08;p.y+=p.vy;
+      if(p.y<-8){p.y=h+8;p.x=Math.random()*w}if(p.x<-8)p.x=w+8;if(p.x>w+8)p.x=-8;
+      ctx.beginPath();ctx.fillStyle=`rgba(${p.c},${p.a})`;ctx.shadowBlur=12;ctx.shadowColor=`rgba(${p.c},.35)`;ctx.arc(p.x,p.y,p.r,0,Math.PI*2);ctx.fill();
+    }
+    ctx.shadowBlur=0;raf=requestAnimationFrame(draw);
+  }
+  let pause=false;document.addEventListener('visibilitychange',()=>{if(document.hidden){cancelAnimationFrame(raf);pause=true}else if(pause){pause=false;draw()}});
+  addEventListener('resize',resize,{passive:true});resize();draw();
+})();
+</script>
+
 </body>
 </html>
